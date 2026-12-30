@@ -1,5 +1,5 @@
 # 🚀 Real-Time Financial Data Pipeline (Medallion Architecture)
-**A Production-Grade Data Engineering project using Kafka, Spark, and Airflow.**
+**A data engineering portfolio project using Kafka, Spark, and Airflow.**
 
 ## 📌 Overview
 This pipeline ingests real-time cryptocurrency market data, processes it via a distributed messaging layer, and organizes it into a **Medallion Architecture (Bronze/Silver/Gold)**.
